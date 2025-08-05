@@ -4,12 +4,14 @@ import PostForm from "./components/PostForm";
 import PostList from "./components/PostList";
 import EditPostModal from "./components/EditPostModal";
 
-const { Title } = Typography;
-const { Content } = Layout;
+const { Title, Text } = Typography;
+const { Content, Footer } = Layout;
 
 function App() {
   // Estado para guardar el post que se esta editando (null si no hay ninguno)
   const [editingPost, setEditingPost] = useState(null);
+
+  const currentDate = new Date().toLocaleDateString("es-AR"); // fecha para el footer
 
   return (
     <Layout style={{ minHeight: "100vh", background: "#f5f5f5" }}>
@@ -40,6 +42,10 @@ function App() {
           />
         )}
       </Content>
+
+      <Footer style={{ textAlign: "center", background: "#fff" }}>
+        <Text strong>Desarrollado por Rocío Airasca</Text> — <Text>{currentDate}</Text>
+      </Footer>
     </Layout>
   );
 }
