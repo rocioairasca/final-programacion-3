@@ -1,70 +1,62 @@
-# Getting Started with Create React App
+#  Final Programacion 3
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Proyecto desarrollado como parte del **Final de Programación 3**.  
+La aplicacion consume la API publica [JSONPlaceholder](https://jsonplaceholder.typicode.com) y permite:
 
-## Available Scripts
+-  Listar publicaciones (**GET**)
+-  Filtrar publicaciones por titulo o contenido
+-  Crear nuevas publicaciones (**POST**)
+-  Editar publicaciones existentes (**PUT**)
+-  Interfaz visual con **Ant Design**
+-  Alertas en pantalla para confirmar acciones
+-  Despliegue en **Vercel**
 
-In the project directory, you can run:
+---
 
-### `npm start`
+##  Demo en linea
+- **Vercel:** https://final-programacion-3.vercel.app
+- **Codigo en GitHub:** https://github.com/tuusuario/final-programacion-3
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+##  Tecnologias utilizadas
+- **React** (Create React App)
+- **Ant Design** (UI Components)
+- **Axios** (consumo de API)
+- **JavaScript ES6**
+- **Vercel** (deploy)
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+##  Estructura del proyecto
+src/
+ ├── components/
+ │    ├── PostList.js        # Tabla con posts y buscador
+ │    ├── PostForm.js        # Formulario para crear posts
+ │    ├── EditPostModal.js   # Modal para editar posts
+ ├── api.js                  # Funciones para consumir la API
+ ├── App.js                  # Componente principal
+ └── index.js                # Punto de entrada
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+##  Instalacion y ejecucion local
+1. **Clonar el repositorio**
+   git clone https://github.com/tuusuario/final-programacion-3.git
+   cd final-programacion-3
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+2. **Instalar dependencias**
+   npm install
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+3. **Ejecutar en modo desarrollo**
+   npm start
 
-### `npm run eject`
+4. **Abrir en el navegador**
+   http://localhost:3000
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+##  Autora
+Desarrollado por **Rocío Airasca**  
+ *Fecha:* 5 de agosto de 2025
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
